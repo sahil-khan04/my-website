@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Result Board</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #ffffdf;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.top {
+  background: purple;
+  color: white;
+  font-size: 23px;
+  font-weight: bold;
+  padding: 18px 8px;
+  border: 4px solid #ff00ff;
+}
+
+.banner {
+  background: red;
+  color: white;
+  font-size: 30px;
+  font-weight: bold;
+  padding: 22px 5px;
+  margin-top: 5px;
+}
+
+.result {
+  padding: 35px 10px;
+  border-bottom: 1px solid #bb7777;
+}
+
+.name {
+  color: blue;
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.number {
+  color: #111;
+  font-size: 40px;
+  font-weight: bold;
+  margin: 15px;
+}
+
+.refresh {
+  background: #526e7b;
+  color: white;
+  border: 2px solid #82949a;
+  border-radius: 15px;
+  box-shadow: 0 5px #222;
+  font-size: 28px;
+  font-weight: bold;
+  padding: 10px 25px;
+  margin-top: 10px;
+}
+
+.bottom {
+  background: #333;
+  padding: 20px;
+}
+
+.pageRefresh {
+  background: purple;
+  color: white;
+  padding: 15px 30px;
+  border-radius: 35px;
+  border: none;
+  font-size: 20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="top">
+Result Board • Daily Updates • Results
+</div>
+
+<div class="banner">
+▼ Fastest Result Updates ▼
+</div>
+
+<div class="result">
+  <div class="name">Matka bazar 1</div>
+  <div class="number">222-63-111</div>
+  <button class="refresh" onclick="location.reload()">Refresh</button>
+</div>
+
+<div class="result">
+  <div class="name">ambani 2</div>
+  <div class="number">222-69-333</div>
+  <button class="refresh" onclick="location.reload()">Refresh</button>
+</div>
+
+<div class="result">
+  <div class="name">adani 3</div>
+  <div class="number">789-44-130</div>
+  <button class="refresh" onclick="location.reload()">Refresh</button>
+</div>
+
+<div class="bottom">
+<button class="pageRefresh" onclick="location.reload()">
+⟳ Refresh Page
+</button>
+</div>
+
+</body>
+</html>
